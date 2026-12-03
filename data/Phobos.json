@@ -2,10 +2,21 @@
     "id": 198,
     "name": "Phobos",
     "author": "Diviner",
-    "creators": ["Krmal and more"],
+    "creators": [
+        "Krmal and more"
+    ],
     "verifier": "Diviner",
     "verification": "https://www.youtube.com/watch?v=S3NwknX1dhc&list=RDS3NwknX1dhc",
     "percentToQualify": 68,
     "password": "Not Copyable",
-    "records": []
+    "records": [
+        {
+            "user": "julia",
+            "country": "US",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false,
+            "link": "https://www.youtube.com/watch?v=Qeg8j2pr-0w"
+        }
+    ]
 }
