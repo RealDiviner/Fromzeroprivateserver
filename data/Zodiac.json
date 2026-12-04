@@ -2,10 +2,21 @@
     "id": 203,
     "name": "Zodiac",
     "author": "Diviner",
-    "creators": ["A Lot Of People"],
+    "creators": [
+        "A Lot Of People"
+    ],
     "verifier": "Lee_Ping67",
     "verification": "www.youtube.com/watch?v=Si0aV7WkzpA&list=RDSi0aV7WkzpA",
     "percentToQualify": 74,
     "password": "Not Copyable",
-    "records": []
+    "records": [
+        {
+            "user": "femboy:3",
+            "country": "CA",
+            "percent": 76,
+            "hz": 240,
+            "mobile": false,
+            "link": "https://www.youtube.com/watch?v=ZcxvoKucYwY"
+        }
+    ]
 }
