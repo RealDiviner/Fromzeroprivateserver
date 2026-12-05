@@ -17,6 +17,14 @@
             "hz": 240,
             "mobile": false,
             "link": "https://www.youtube.com/watch?v=ZcxvoKucYwY"
+        },
+        {
+            "user": "Diviner",
+            "country": "US",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false,
+            "link": "https://www.youtube.com/watch?v=CAQ4TLjtJ3Y"
         }
     ]
 }
