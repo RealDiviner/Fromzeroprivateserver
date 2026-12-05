@@ -2,10 +2,21 @@
     "id": 176,
     "name": "Xo",
     "author": "Diviner",
-    "creators": ["Krmal"],
+    "creators": [
+        "Krmal"
+    ],
     "verifier": "Djsodhwi",
     "verification": "https://www.youtube.com/watch?v=vcAdWah55Z4&list=RDvcAdWah55Z4&start_radio=1",
     "percentToQualify": 69,
     "password": "Not Copyable",
-    "records": []
+    "records": [
+        {
+            "user": "Lee_Ping67",
+            "country": "US",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false,
+            "link": "https://www.youtube.com/watch?v=vcAdWah55Z4"
+        }
+    ]
 }
