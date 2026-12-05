@@ -33,6 +33,14 @@
             "hz": 240,
             "mobile": false,
             "link": "https://www.youtube.com/watch?v=gh9OiK4zrh4"
+        },
+        {
+            "user": "MagicMike",
+            "country": "GB",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false,
+            "link": "https://www.youtube.com/watch?v=gh9OiK4zrh4"
         }
     ]
 }
