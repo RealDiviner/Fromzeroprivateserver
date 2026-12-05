@@ -2,46 +2,56 @@
     "id": 128,
     "name": "Sakupen Hell",
     "author": "Diviner",
-    "creators": ["idk"],
+    "creators": [
+        "idk"
+    ],
     "verifier": "Diviner",
     "verification": "https://www.youtube.com/watch?v=U84GRxrWyd8",
     "percentToQualify": "61",
     "password": "Free To Copy",
-    "records": [  
+    "records": [
         {
             "user": "femboy:3",
             "country": "CA",
             "link": "https://www.youtube.com/watch?v=VV0IccFXb0Q&list=RDVV0IccFXb0Q",
             "percent": 100,
             "hz": 240
-             },
+        },
         {
             "user": "Djsodhwi",
             "country": "US",
             "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
             "percent": 100,
             "hz": 240
-             },
+        },
         {
             "user": "cryingrn",
             "country": "US",
             "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
             "percent": 100,
             "hz": 240
-             },
+        },
         {
             "user": "LeahAutist",
             "country": "US",
             "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
             "percent": 100,
             "hz": 240
-             },
+        },
         {
             "user": "LeechMan50",
             "country": "PL",
             "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
             "percent": 100,
             "hz": 240
+        },
+        {
+            "user": "Lee_Ping67",
+            "country": "US",
+            "percent": 100,
+            "hz": 240,
+            "mobile": false,
+            "link": "https://www.youtube.com/watch?v=MgJeijBGKHU"
         }
     ]
 }
